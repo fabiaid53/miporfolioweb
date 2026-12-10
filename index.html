@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio profesional de Fabiana A. Dominguez - Python & Full Stack Developer">
+    <title>Portfolio | Fabiana A. Dominguez</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Estilos base recomendados (puedes moverlos a tu archivo style.css) */
+        :root {
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border-radius: 16px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+            padding: 2.5rem;
+            border: 1px solid var(--border-color);
+        }
+
+        /* Header / Perfil */
+        .profile-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .img-container {
+            width: 130px;
+            height: 130px;
+            margin: 0 auto 1.25rem;
+            border-radius: 0;
+            overflow: hidden;
+            border: 4px solid var(--primary);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+        }
+
+        .foto-perfil {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 1.85rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .subtitle {
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 1.05rem;
+            margin-top: 0.25rem;
+        }
+
+        /* Navegación */
+        .btn-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.75rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .btn {
+            padding: 0.6rem 1.2rem;
+            border: 1px solid var(--border-color);
+            background-color: #ffffff;
+            color: var(--text-main);
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            transform: translateY(-1px);
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+            color: #ffffff;
+        }
+
+        /* Secciones */
+        section {
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .descripcion {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Badges / Habilidades */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            list-style: none;
+        }
+
+        .skill-badge {
+            background-color: #eff6ff;
+            color: #1e40af;
+            padding: 0.45rem 0.9rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid #dbeafe;
+        }
+
+        .tech-badge {
+            background-color: #f1f5f9;
+            color: #334155;
+            padding: 0.45rem 0.9rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+        <!-- Encabezado de Perfil -->
+        <header class="profile-header">
+            <div class="img-container">
+                <img id="person-img" src="./img/153fabianadominguez.jpg" alt="Foto de perfil de Fabiana A. Dominguez" class="foto-perfil">
+            </div>
+            <h1 id="author">Fabiana A. Dominguez</h1>
+            <p id="info" class="subtitle">Python Developer | Full Stack &amp; Automation</p>
+        </header>
+
+        <!-- Barra de Navegación (Sin el botón Videos) -->
+        <nav class="btn-container" aria-label="Navegación del portfolio">
+            <button class="btn" id="btn-sobre-mi">Sobre mí</button>
+            <button class="btn" id="btn-certificados">Certificados</button>
+            <button class="btn" id="btn-proyectos">Proyectos</button>
+            <button class="btn" id="btn-contacto">Contacto</button>
+            <button class="btn btn-primary" id="btn-pdf">Descargar PDF</button>
+        </nav>
+
+        <!-- Sección Sobre Mí -->
+        <section id="sobre-mi" aria-labelledby="heading-about">
+            <h2 id="heading-about">Perfil Profesional</h2>
+            <p class="descripcion">
+                Desarrolladora Python especializada en aplicaciones web con Django y tecnologías frontend. 
+                Con experiencia en desarrollo de proyectos, diseño de bases de datos, creación de interfaces web 
+                y automatización de procesos mediante herramientas de inteligencia artificial. Interesada en 
+                arquitecturas backend modernas, APIs REST y el desarrollo de soluciones escalables.
+            </p>
+        </section>
+
+        <!-- Sección Habilidades Principales -->
+        <section aria-labelledby="heading-skills">
+            <h2 id="heading-skills">Habilidades y Especialidades</h2>
+            <ul class="skills-grid">
+                <li class="skill-badge">Python</li>
+                <li class="skill-badge">FastAPI, Django &amp; Flask</li>
+                <li class="skill-badge">Full Stack Development</li>
+                <li class="skill-badge">React</li>
+                <li class="skill-badge">JavaScript</li>
+                <li class="skill-badge">HTML5 &amp; CSS3</li>
+                <li class="skill-badge">Automatización con n8n</li>
+                <li class="skill-badge">Inteligencia Artificial</li>
+                <li class="skill-badge">Git &amp; GitHub</li>
+            </ul>
+        </section>
+
+        <!-- Sección Stack Tecnológico -->
+        <section aria-labelledby="heading-tech">
+            <h2 id="heading-tech">Tecnologías y Herramientas</h2>
+            <ul class="skills-grid">
+                <li class="tech-badge">FastAPI</li>
+                <li class="tech-badge">React</li>
+                <li class="tech-badge">Docker</li>
+                <li class="tech-badge">PostgreSQL</li>
+                <li class="tech-badge">Testing con Python</li>
+                <li class="tech-badge">Cloud (Azure / AWS)</li>
+            </ul>
+        </section>
+ <h3>Contacto</h3>
+    <p>📧 fabianaida@outlook.com</p>
+    <p>💼 https://www.linkedin.com/in/fabi-aid-tango1953/
+    <p>🐙https://github.com/soypamelo1974-wq 
+   
+        <!-- Contenedor dinámico para certificados o proyectos -->
+        <article id="contenido-dinamico"></article>
+<p>
+🔗 Certificados:
+</p>
+
+<a href=https://drive.google.com/drive/folders/1u2hme2ykxpFxEoKSY5Zlf3O8xkJQx3Av?usp=drive_link>
+drive.google.com/drive/folders/1QCTQ7kGw_sLciujL_kWeLgcS5j7oXfnx
+</a>
+
+
+
+        </div>
+    </main>
+
+
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+</body>
+
+</html>
+
+
+
+
+
+
