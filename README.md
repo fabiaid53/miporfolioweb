@@ -56,6 +56,8 @@ Mi objetivo es seguir creciendo como desarrolladora, participar en proyectos inn
 - GitHub: [ https://github.com/soypamelo1974-wq]
 - LinkedIn: [https://www.linkedin.com/in/fabi-aid-tango1953/]
 - Email: [fabianaidadominguez1@gmail.com]
+- Certificaciones : https://drive.google.com/drive/folders/1QCTQ7kGw_sLciujL_kWeLgcS5j7oXfnx?usp=drive_link
+---
 
 ---
 
